@@ -1,1 +1,1 @@
-Welcome to the LTX-Customizer wiki!
+This is a tutorial on how to use the program！
